@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Compiled binary
+bin/bonshell
+
+# Placeholder files
+**/.t
