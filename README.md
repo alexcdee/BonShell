@@ -113,7 +113,3 @@ grep error < log.txt
 # Background process
 sleep 10 &
 ```
-
-## License
-
-
